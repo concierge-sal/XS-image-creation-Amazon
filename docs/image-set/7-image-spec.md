@@ -16,8 +16,10 @@ All images 1:1 (Flow output, downloaded at 2K). Layout, crop, background and hea
 | Metal | IMG-05 lines | IMG-06 finish line |
 |---|---|---|
 | Gold | as approved gold set | as approved gold set |
-| Silver | `PREMIUM SILVER` / `RHODIUM FINISH` | `PREMIUM SILVER RHODIUM FINISH` |
-| Black | `PREMIUM BLACK` / `RHODIUM FINISH` (proposed — confirm) | `PREMIUM BLACK RHODIUM FINISH` (proposed — confirm) |
+| Silver | `PREMIUM SILVER` / `RHODIUM PLATED` | `PREMIUM SILVER RHODIUM PLATED` |
+| Black | `PREMIUM BLACK` / `RHODIUM PLATED` | `PREMIUM BLACK RHODIUM PLATED` |
+
+Decided by Sally 14 Dec 2026: image wording matches the listing finish names ("…Rhodium Plated"). Silver sets made before this say "RHODIUM FINISH" on IMG-05/06 and need updating.
 
 ## Closure + mark lines (IMG-06)
 | Type | Closure line | Mark line |

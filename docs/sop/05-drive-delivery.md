@@ -16,7 +16,7 @@ Create the metal folder in the **same parent as `FINAL - Gold`** (look up the go
 SUE24C026-9363472000130-Silver-IMG-04.jpg
 ```
 - Gold sets use the older form `<STYLECODE>-18K-Gold-IMG-0X.jpg` (leave as is).
-- Rings: use the **US 6** barcode of that metal unless Sally says otherwise.
+- Rings: one set per metal, named with the **US 6** barcode of that metal (decided 14 Dec 2026 — images are the same for every size).
 - Metal word: `Gold`, `Silver`, `Black`.
 
 ## Upload

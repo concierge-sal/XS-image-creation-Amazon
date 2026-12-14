@@ -11,7 +11,7 @@ The **Shopify image of the same product and metal is the colour target** — att
 
 Silver was checked side by side with Shopify on 11–14 Dec 2026: earlier "sterling" wording rendered too grey; the block above is the approved tone. Flow asset `SHOPIFY-SILVER-REF` is the shared silver colour swatch.
 
-Listing/image finish names: "18K Gold Plated", "Premium Silver Rhodium Plated", "Premium Black Rhodium Plated" (plated always kept). On images, silver reads `PREMIUM SILVER RHODIUM FINISH`.
+Listing/image finish names: "18K Gold Plated", "Premium Silver Rhodium Plated", "Premium Black Rhodium Plated" (plated always kept). On images: `PREMIUM SILVER RHODIUM PLATED` / `PREMIUM BLACK RHODIUM PLATED` (decided 14 Dec 2026).
 
 ---
 ## Original reference table (all collections)
