@@ -1,5 +1,21 @@
 # Metal References
 
+## X.S capsule — production metal blocks (Google Flow, Dec 2026)
+The **Shopify image of the same product and metal is the colour target** — attach it to every prompt. Words alone drift.
+
+| Metal | Paste as `{METAL}` | Never |
+|---|---|---|
+| 18K Gold Plated | `warm 18k yellow gold plated finish, rich polish, matching the gold Shopify image` | orange, brassy |
+| Premium Silver Rhodium Plated | `bright cool-white polished silver rhodium, pure neutral white-silver mirror polish, exactly matching the silver Shopify image` | grey, blue, warm/gold tint, gold glow from the scene |
+| Premium Black Rhodium Plated | `deep black rhodium plating, glossy gunmetal-black with subtle dark reflections, exactly matching the black Shopify image` | matte plastic, brown |
+
+Silver was checked side by side with Shopify on 11–14 Dec 2026: earlier "sterling" wording rendered too grey; the block above is the approved tone. Flow asset `SHOPIFY-SILVER-REF` is the shared silver colour swatch.
+
+Listing/image finish names: "18K Gold Plated", "Premium Silver Rhodium Plated", "Premium Black Rhodium Plated" (plated always kept). On images: `PREMIUM SILVER RHODIUM PLATED` / `PREMIUM BLACK RHODIUM PLATED` (decided 14 Dec 2026).
+
+---
+## Original reference table (all collections)
+
 Names below are the metal names used on sallyskoufis.com. Use the **exact name** that is on the SKU's Amazon listing, and paste its prompt block into `{METAL_BLOCK}`.
 
 ## Visual reference files (Google Drive — open and attach as image reference)

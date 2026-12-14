@@ -1,1 +1,7 @@
 qa_crops/
+out/
+outputs/
+*.tmp
+.DS_Store
+# generated images never go in git: they live in Google Drive FINAL folders
+FINAL*/

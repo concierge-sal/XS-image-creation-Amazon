@@ -1,11 +1,13 @@
 # Brand Style — STRICT (fonts + colours)
 
+> **Red (decided 14 Dec 2026):** the X.S red already used in the approved sets is the master — `#560C0D`. Sampled from approved FINAL images: backgrounds read #4D100F–#5C1213, i.e. this red under studio light. `#751F14` is not used for X.S.
+
 These rules are mandatory for every image (Slots 2–9 + EBC). No other fonts or colours may be used. The Main image is always product-only on pure white (see `sop/amazon-image-policy.md`).
 
 ## Fonts — STRICT (from the live site, 23–24 Nov 2026)
 | Use | Font | Setting |
 |---|---|---|
-| **Headings** (every image headline) | **Bodoni Moda Italic** (Google Font) | Italic 400, high-contrast Didone; **sentence case** like the site ("Worn, not shown"), never all caps; normal letter-spacing |
+| **Headings** (every image headline) | High-contrast serif, **upright, ALL CAPITALS**, as in the approved gold sets ("MADE TO BE NOTICED.") | Decided by Sally 14 Dec 2026 — replaces the earlier Bodoni Moda Italic sentence-case rule |
 | **Everything else**: labels, callouts, measurements, body lines, footer | **Jost** (Google Font) | Labels: Medium 500, UPPERCASE, letter-spacing 0.15–0.2em. Body: Regular 400, sentence case. Big numbers: Light 300 |
 
 - Site reference: `reference-sets/brand-info/site-heading-font_Bodoni-Moda-Italic.png` (homepage image headline, CSS `--d1-serif`).

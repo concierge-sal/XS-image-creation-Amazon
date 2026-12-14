@@ -9,16 +9,11 @@ Source: Shopify Admin, pulled 23 Nov 2026. All X.S products are **DRAFT** in Sho
 - Creatives are kept in the Drive folder **"XS_Amazon_Creatives"**. Studio originals live in each product's Drive folder (e.g. "X.Sculpt Huggie Grande Earrings - SUE24C027 - 7 x 20mm").
 - Image style must match the approved COS-JESUSNAMES set. Brand rules: `references/brand-style.md`.
 
-## Amazon finish names (use on Amazon, not the Shopify names)
-| Shopify variant name | Amazon name |
-|---|---|
-| 18K Gold Plated Brass / 18K Gold Vermeil / Premium Gold Plated | **Gold Toned** (titles, highlights, bullets, description: everywhere) |
-| Premium Silver Rhodium / Silver Plated Brass / Silver Rhodium Plate | **Silver Rhodium** |
-| Premium Black Rhodium / Black Plated Brass / Black Rhodium Plate | **Black Rhodium** |
-
-- Avoid the word "plated" in Amazon names.
-- Keep **brass** out of the Item Highlights; disclose it in the bullets and description.
-- Image text must use the same names as the listing. Put "Gold Toned" on images, not "18K Gold Plated". ⚠ The XSculpt Grande Huggie prompt sheet still says "18K Gold Plated" and must be switched to "Gold Toned".
+## Amazon finish names (current, Dec 2026)
+Listings follow the Shopify wording and keep "plated": **18K Gold Plated** · **Premium Silver Rhodium Plated** · **Premium Black Rhodium Plated**. (The older "Gold Toned / Silver Rhodium / Black Rhodium" names are retired.)
+- Keep **brass** out of the Item Highlights; disclose it in bullets and description.
+- Size names on Amazon: Grande → **Large**, core → **Medium**, Petite stays.
+- XS rings are sculpted and tapered: never call them "bands".
 
 ## Claims: never on Amazon images or listing text (unless documented)
 Every Shopify X.S description includes **"Hypoallergenic"**, **"Sustainably Sourced & Developed"** and **"Fine Artisanal Craftsmanship"**. All three are excluded (see `sop/amazon-image-policy.md`). Allowed facts: material, finish, size, weight, closure type, what's in the box.
